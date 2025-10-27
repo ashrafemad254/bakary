@@ -1,0 +1,215 @@
+body{
+    margin: 0;
+}
+.clr{
+    clear: both;
+}
+
+.alegreya-sans-regular {
+  font-family: "Alegreya Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.section-home{
+   background-image: url(../img/drew-coffman-1872.jpg);
+   background-size: cover;
+   height: 100vh;
+}
+
+.section-home .navbar{
+    width: 100%;
+   
+}
+.section-home .navbar .navbar-logo{
+    width: 200px;
+    float: left;
+  padding-left: 40px;
+  padding-top: 15px;
+}
+.section-home .navbar .navbar-logo img{
+    width: 100%;
+}
+.section-home .navbar .navbar-links{
+    margin: 20px;
+     float: right;
+}
+.section-home .navbar .navbar-links ul li a{
+    margin: 20px;
+     color: #fff;
+     text-decoration: none;
+}
+.section-home .navbar .navbar-links ul li {
+    font-size: 18px;
+    display: inline-block;
+}
+
+.section-home .home{
+    text-align: center;
+    width: 50%;
+    margin: auto;
+    margin-top: 200px;
+}
+.section-home .home p{
+    color:#fff;
+    font-size: 22px;
+}
+.section-home .home h1{
+    color: #fff;
+}
+
+/* Enad Home */
+
+/* start section 2 */
+
+
+.section-2{
+    background-color: #fff;
+}
+.section-2 .img-section2{
+    width: 50%;
+    float: left;
+}
+.section-2 .img-section2 img{
+  width: 80%;
+  padding: 40px;
+  margin-top: 40px;
+}
+
+.section-2 .section-test{
+    float: right;
+    width: 50%;
+    height: 300px;
+    margin-top: 150px;
+    color: #686868;
+}
+.section-2 .section-test h2{
+   
+    font-size: 32px;
+    color: black;
+}
+
+.section-2 .section-test p{
+
+      font-size: 17px;   
+}
+
+.section-2 .section-test li span{
+      font-size: 17px;  
+}
+.section-2 .section-test li{
+    height: 60px;
+}
+
+.section-3{
+    background-color: #f8f8f8;
+}
+
+.section-3 .left{
+    width: 50%;
+    float: left;
+    height: 300px;
+   margin-top: 100px;
+
+}
+.section-3 .left .text3{
+    padding: 50px;
+}
+.section-3 .left .text3 p{
+    color :#686868;
+}
+.section-3 .right{
+    width: 40%;
+    float: right;
+    padding: 50px;
+}
+
+.section-3 .right img{
+    width: 90%;
+}
+
+
+.section-4 .container4{
+    text-align: center;
+    width: 90%;
+    margin: auto;
+   
+}
+.section-4 .container4 .item{
+  
+    width: 30%;
+    float: left;
+    margin: 10px;
+    
+}
+.section-4 .container4 .item img{
+    width: 100%;
+   
+}
+
+.section-4 .container4 .item h4{
+    font-size: 20px;
+}
+.section-4 .container4 .item p{
+    font-size: 17px;
+    color :#686868;
+}
+
+
+.section5{
+    width: 100%;
+    margin: auto;
+    background-color: #f8f8f8;
+   overflow: hidden;
+}
+
+
+.section5 .text-5{
+    width: 40%;
+    float: left;
+    height: 300px;
+   margin-top: 100px;
+   padding: 40px;
+   
+}
+
+.section5 .map{
+    width: 50%;
+    float: right;
+}
+
+.footer{
+    width: 100%;
+    background-color: rgb(64, 61, 56);
+    padding: 50px 0;
+   
+}
+.footer .footer-container{
+    width: 90%;
+    margin: auto;
+    overflow: hidden;
+   
+}
+.footer .footer-contact{
+    width: 25%;
+    float: left;
+}
+
+.footer .footer-contact h5{
+    color: white;
+}
+.footer .footer-contact li,.footer .footer-contact p{
+    color: rgb(150, 150, 150);
+}
+
+.footer-botoom{
+    background-color:rgb(53, 51, 48);
+    text-align: center;
+    overflow: hidden;
+    margin-top: 20px;
+}
+.footer-botoom .footerb-container p{
+    color: rgb(119, 119, 119) ;   
+}
+
+
